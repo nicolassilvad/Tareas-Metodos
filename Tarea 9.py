@@ -51,3 +51,7 @@ for p in [2,3,4]:
     error=np.abs(solucion[1]-solucion_analitica(solucion[0]))
     print(f"p={p}:error={max(error)}") #los tres valores de p dan casi el mismo error pero en p=2 da un resultado mejor
     
+
+# Nota: 6.0
+# Base: 1/1; funcionamiento: 4/4; comentarios: 0/1; claridad: 1/1.
+# Faltan comentarios que expliquen el arranque con RK4, el predictor y las correcciones iteradas.

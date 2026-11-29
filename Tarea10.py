@@ -14,3 +14,7 @@ def chi2cum(x, n): #probabilidad de tener un chi menor a x
 print(1-chi2cum(chi2,3)) # 1-chi2cum es la probabilidad de tener un chi**2 mayor
 #para que el ajuste sea bueno la probabilidad debe ser mayor a 0,001 y como la probabilidad reultante es 0.17211148449266722 enotnces es un buen ajuste
     
+
+
+# Nota: 7.0
+# Base: 1/1; funcionamiento: 4/4; comentarios: 1/1; claridad: 1/1.
